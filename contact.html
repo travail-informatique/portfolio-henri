@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacter Henri Lamoril pour une demande de cours, de coaching ou une opportunité professionnelle.">
+  <title>Contact — Henri Lamoril</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="Accueil Henri Lamoril">HL<span>.</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="./index.html#profil">À propos</a>
+      <a href="./index.html#experience">Expérience</a>
+      <a href="./index.html#competences">Compétences</a>
+      <a class="nav-cta" href="./contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-heading">
+      <p class="eyebrow">PRENDRE CONTACT</p>
+      <h1>Parlons de<br><span>votre projet.</span></h1>
+      <p>Pour une demande de cours, de coaching ou pour échanger au sujet d'une opportunité professionnelle, vous pouvez utiliser le formulaire ci-dessous.</p>
+    </section>
+
+    <section class="contact-layout">
+      <aside class="contact-aside">
+        <div>
+          <p class="section-kicker">PRESTATIONS &amp; OPPORTUNITÉS</p>
+          <h2>Comment<br>pouvons-nous<br>échanger ?</h2>
+        </div>
+        <div class="service-list">
+          <article><span>01</span><div><h3>Cours</h3><p>Demandes concernant des cours ou un accompagnement pédagogique.</p></div></article>
+          <article><span>02</span><div><h3>Coaching</h3><p>Échanges autour d'un besoin de coaching ou d'accompagnement.</p></div></article>
+          <article><span>03</span><div><h3>CDD &amp; CDI</h3><p>Prise de contact au sujet d'opportunités professionnelles en CDD ou CDI.</p></div></article>
+        </div>
+        <a class="email-link" href="#contact-form">Accéder au formulaire ↗</a>
+        <p class="note">Thèmes : relation client, économie, gestion et découverte de la banque privée.</p>
+      </aside>
+
+      <div class="form-panel">
+        <form id="contact-form">
+          <div class="form-row">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" minlength="2" maxlength="80" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Adresse e-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <label for="organisation">Organisation</label>
+            <input id="organisation" name="organisation" type="text" autocomplete="organization" maxlength="120">
+          </div>
+          <div class="form-row">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="5" minlength="10" maxlength="1500" required></textarea>
+          </div>
+          <div class="form-grid">
+            <div class="form-row">
+              <label for="date_souhaitee">Date souhaitée</label>
+              <input id="date_souhaitee" name="date_souhaitee" type="date">
+            </div>
+            <div class="form-row">
+              <label for="heure_souhaitee">Heure souhaitée</label>
+              <select id="heure_souhaitee" name="heure_souhaitee">
+                <option value="">Non précisé</option>
+                <option value="09:00">09:00</option>
+                <option value="12:30">12:30</option>
+                <option value="17:00">17:00</option>
+                <option value="18:00">18:00</option>
+              </select>
+            </div>
+          </div>
+          <p class="note">La date et l’heure sont facultatives et servent uniquement pour un coaching. Pour ce TP, utilisez uniquement des données fictives.</p>
+          <button class="button button-dark submit-button" type="submit">Envoyer la demande <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="./index.html">HL<span>.</span></a>
+    <p>© <span data-current-year></span> Henri Lamoril</p>
+    <a href="./index.html">Retour à l'accueil</a>
+  </footer>
+</body>
+</html>
